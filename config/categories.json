@@ -1,0 +1,26 @@
+[
+  {
+    "id": "formacao",
+    "name": "Formação"
+  },
+  {
+    "id": "empresas",
+    "name": "Gestão empresarial"
+  },
+  {
+    "id": "juridico",
+    "name": "Serviços jurídicos"
+  },
+  {
+    "id": "vantagens",
+    "name": "Serviços e vantagens"
+  },
+  {
+    "id": "interno",
+    "name": "Gestão interna"
+  },
+  {
+    "id": "outros",
+    "name": "Outras aplicações"
+  }
+]
