@@ -20,6 +20,10 @@
     "name": "Gestão interna"
   },
   {
+    "id": "conformidade",
+    "name": "Ética e conformidade"
+  },
+  {
     "id": "outros",
     "name": "Outras aplicações"
   }

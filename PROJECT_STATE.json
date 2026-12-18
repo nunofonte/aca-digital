@@ -1,9 +1,9 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "status": "candidate",
+  "applications": 8,
   "pending": [
-    "Activar GitHub Pages",
-    "Confirmar URLs",
+    "Confirmar publicação da versão 0.1.1",
     "Testar incorporação e autenticação real",
     "Executar testes e validar interface no navegador",
     "Confirmar identidade visual institucional"

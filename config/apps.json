@@ -1,1 +1,74 @@
-[]
+[
+  {
+    "id": "aca-online",
+    "name": "ACA ONLINE",
+    "category": "interno",
+    "description": "Plataforma ACA ONLINE",
+    "status": "active",
+    "mode": "iframe",
+    "url": "https://script.google.com/macros/s/AKfycbzsXb-pXgvidVVe9z4XnU0EC1SOl-qIV3z5Zu8sMXBs59UGPKbtxzLBjdQqr_1RLxcOCg/exec"
+  },
+  {
+    "id": "cel-online",
+    "name": "CEL ONLINE",
+    "category": "interno",
+    "description": "Plataforma CEL ONLINE",
+    "status": "active",
+    "mode": "iframe",
+    "url": "https://script.google.com/macros/s/AKfycby58iaxFwBxNepy8rvZbyFNsgiCbAPa3qKQUVeTKvXkjZnLWpkW3kRSvFqMUUs2ffoh/exec"
+  },
+  {
+    "id": "rede-aca-vantagens",
+    "name": "Rede ACA Vantagens — Protocolo Preferencial de Desconto",
+    "category": "vantagens",
+    "description": "Protocolo preferencial de desconto",
+    "status": "active",
+    "mode": "iframe",
+    "url": "https://script.google.com/macros/s/AKfycbz45R8k94eftosZ70gb2atSt9ErwWfH9Txqaf0i74K3CgT8HnbsrhwbowT-HTdvATIPCw/exec"
+  },
+  {
+    "id": "dtp-online",
+    "name": "DTP ONLINE",
+    "category": "formacao",
+    "description": "Gestão técnico-pedagógica",
+    "status": "active",
+    "mode": "iframe",
+    "url": "https://script.google.com/macros/s/AKfycbwElphuzV-vENqr3l5wRbysc1yzwaTJkfDk-pIqfPnUlKlrXWtoYJp7E33mbaw1nqsDtQ/exec"
+  },
+  {
+    "id": "copia-dtp-modelo",
+    "name": "CÓPIA DTP MODELO",
+    "category": "formacao",
+    "description": "Cópia do modelo DTP",
+    "status": "active",
+    "mode": "iframe",
+    "url": "https://script.google.com/macros/s/AKfycbxuLYUPzYArDT1SioXsse11tCJjCBvLNi7qAqpYGP3q1JY_u7G6_QUujViprWFILiu5/exec"
+  },
+  {
+    "id": "canal-denuncias",
+    "name": "CANAL DE DENÚNCIAS",
+    "category": "conformidade",
+    "description": "Acesso directo ao canal de denúncias",
+    "status": "active",
+    "mode": "external",
+    "url": "https://script.google.com/macros/s/AKfycbx6muJqYq2l3LVGgL6pWn4pgUUOO2z1uG6VCMVUDbcRY5mBWh2hBRdyUKaxNNDfNPoL/exec"
+  },
+  {
+    "id": "regulamento-denuncias",
+    "name": "REGULAMENTO CANAL DE DENÚNCIAS",
+    "category": "conformidade",
+    "description": "Consulta do regulamento do canal de denúncias",
+    "status": "active",
+    "mode": "iframe",
+    "url": "https://script.google.com/macros/s/AKfycbwr2BrbYkuz4GcuWzsD998s9AzFLfpJoupRIyO0FrpZGFhgQLyRBnwd6yZac7xE4D1Txw/exec"
+  },
+  {
+    "id": "minuta-online",
+    "name": "MINUTA ONLINE",
+    "category": "juridico",
+    "description": "Minutas e documentação jurídica",
+    "status": "active",
+    "mode": "iframe",
+    "url": "https://script.google.com/macros/s/AKfycby0uYy33PgSz8rR8nOF4QtC_I6Ihyf3c40adPiTLUIbL7TnxTK6SOKvF7C8MDsiKIA9AA/exec"
+  }
+]
